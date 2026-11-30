@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- Re-pinned the qte77/.github reusable workflows (`bump-version.yml`, `publish-release.yml`, `tag-release.yml`) from v0.1.2 to the v0.1.3 tag commit: the bump stops when the base branch moved after its checkout (qte77/.github#82); Release notes drop a trailing `---` separator (qte77/.github#84)
 - One SBOM PR per repository: commits go to the fixed branch `auto/sbom-update` (was a new
   `auto/sbom-update-<timestamp>` branch per run), force-moved each run by `scripts/api-commit.sh`, so an
   open SBOM PR is updated in place instead of a new one stacking up. `pr_url` is that PR's URL.
